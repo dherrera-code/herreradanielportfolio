@@ -17,7 +17,7 @@ const ViewProject = () => {
             <div className='pb-10 '>
                 <div className='flex items-stretch flex-wrap flex-row justify-center gap-9'>
                     {projects.map((project) => (
-                        <Card key={project.Id} className="max-w-sm bg-slate-100 hover-card hover:border hover:border-black"
+                        <Card key={project.Id} className="max-w-[22rem] bg-slate-100 hover-card hover:border hover:border-black"
                             imgAlt={project.Title}
                             imgSrc={project.ImgSrc}
                         >
@@ -31,12 +31,12 @@ const ViewProject = () => {
                                 <div className='grid grid-cols-2 gap-10 pt-5 place-items-center'>
                                     <Link target='_blank' href={project.HostLink}>
                                         <Button className='px-10 text-[0.75rem] lg:text-[1rem] hover:bg-[#6b63d1] bg-[#3730A3] whitespace-nowrap' >
-                                            Live Demo
+                                            View Site
                                         </Button>
                                     </Link>
                                     <Link target='_blank' href={project.GithubLink}>
-                                        <Button className='px-10 text-[0.75rem] lg:text-[1rem] text-black border hover:bg-gray-200 bg-white border-[#3730A3]'>
-                                            Source
+                                        <Button className='px-10 text-[0.75rem] lg:text-[1rem] text-black border hover:bg-gray-200 bg-white border-[#3730A3] whitespace-nowrap'>
+                                            View Code
                                         </Button>
                                     </Link>
                                 </div>
