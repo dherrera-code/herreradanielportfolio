@@ -17,7 +17,7 @@ const ViewProject = () => {
             <div className='pb-10 '>
                 <div className='flex items-stretch flex-wrap flex-row justify-center gap-9'>
                     {projects.map((project) => (
-                        <Card key={project.Id} className="max-w-[22rem] bg-slate-100 hover-card hover:border hover:border-black"
+                        <Card key={project.Id} className="max-w-[21rem] bg-slate-100 hover-card hover:border hover:border-black"
                             imgAlt={project.Title}
                             imgSrc={project.ImgSrc}
                         >

@@ -80,7 +80,7 @@ const ContactForm = () => {
                 </div>
             }
 
-            <form onSubmit={handleSubmit} className="grid p-5 rounded-sm sm:p-8 my-5 md:my-5 md:mx-5 round items-center bg-white border border-gray-200 shadow-sm flex-col gap-4 text-[0.75rem] md:text-[1rem]">
+            <form onSubmit={handleSubmit} className="grid py-5 p-3 rounded-sm sm:p-8 my-5 md:my-5 md:mx-5 round items-center bg-white border border-gray-200 shadow-sm flex-col gap-4 text-[0.75rem] md:text-[1rem]">
                 <div className='grid grid-cols-1 md:grid-cols-2 gap-6'>
                     <div>
                         <div className="mb-2 block">
